@@ -1,0 +1,26 @@
+# Data files (generated, not source)
+*.json
+*.html
+
+# Raw scraped data
+raw_data/
+
+# Output files
+book_masterlist.json
+BOOK_MASTERLIST.md
+stats.json
+manual_scrape_results.json
+
+# Generated content
+episodes/
+books/
+analysis/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
